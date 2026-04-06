@@ -1,0 +1,5 @@
+{
+  "name": "Hệ Thống Quản Lý Đề Thi",
+  "description": "Hệ thống tạo đề thi và quản lý ma trận đề thi tự động.",
+  "requestFramePermissions": []
+}
